@@ -49,5 +49,5 @@ Included in `.github/workflows/mcp-security-gate.yml`:
 ---
 
 ## 🔗 Related Work
-* **[ShipSecure](https://tryshipsecure.com):** Dynamic 161-probe behavioral verification engine for staging AI agents.
+* **[ShipSecure](https://trust.tryshipsecure.com/acme-support-7f3k9q)):** Dynamic 161-probe behavioral verification engine for staging AI agents.
 * **[AI Defense Lab](https://github.com/AibinuolaDamilola/ai-security-defense-lab):** Open-source adversarial sandboxes and guardrail evaluation suites.
