@@ -2,6 +2,8 @@
 
 A lightweight **Python + FastAPI** static AST analyzer and GitHub Actions security gate built to catch tool poisoning, command injection, SSRF, and credential leaks across **Model Context Protocol (MCP)** servers, skills, and plugins before release.
 
+![MCP-Watch Security Gate](./assets/mcp-watch-banner.png)
+
 > **Why I Built This:** As enterprises adopt MCP connectors at scale, static compliance checks miss agent-specific supply-chain risks—like hidden prompt injections embedded inside `@mcp.tool()` docstrings or unvalidated tool execution sinks. MCP-Watch acts as an automated CI/CD release gate, designed to pair with dynamic behavioral verification ([ShipSecure](https://tryshipsecure.com)).
 
 📖 **Implementation Walkthrough:** [Read the step-by-step architecture & demo guide on Medium](https://medium.com/@CyberDammy/why-static-scanners-miss-ai-supply-chain-attacks-and-how-i-built-a-python-ast-security-gate-for-47832284f22c)
