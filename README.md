@@ -4,6 +4,8 @@ A lightweight **Python + FastAPI** static AST analyzer and GitHub Actions securi
 
 > **Why I Built This:** As enterprises adopt MCP connectors at scale, static compliance checks miss agent-specific supply-chain risks—like hidden prompt injections embedded inside `@mcp.tool()` docstrings or unvalidated tool execution sinks. MCP-Watch acts as an automated CI/CD release gate, designed to pair with dynamic behavioral verification ([ShipSecure](https://tryshipsecure.com)).
 
+📖 **Implementation Walkthrough:** [Read the step-by-step architecture & demo guide on Medium](https://medium.com/@CyberDammy/why-static-scanners-miss-ai-supply-chain-attacks-and-how-i-built-a-python-ast-security-gate-for-47832284f22c)
+
 ---
 
 ## 🔍 Detection Coverage
@@ -28,11 +30,11 @@ python mcp_watch_scanner.py ./examples/vulnerable_mcp_demo.py
 
 ### 2. Run as a FastAPI Microservice
 ```bash
-uvicorn mcp_watch_scanner:app --reload
+uvicorn mcp_watch_scanner:app --host 0.0.0.0 --port 8000
 ```
 Send a scan request:
 ```bash
-curl -X POST "http://127.0.0" \
+curl -X POST "localhost:8000/scan" \
   -H "Content-Type: application/json" \
   -d '{"target_path": "./examples/vulnerable_mcp_demo.py"}'
 ```
@@ -49,5 +51,5 @@ Included in `.github/workflows/mcp-security-gate.yml`:
 ---
 
 ## 🔗 Related Work
-* **[ShipSecure](https://trust.tryshipsecure.com/acme-support-7f3k9q):** Dynamic 161-probe behavioral verification engine for staging AI agents.
+* **[ShipSecure](https://tryshipsecure.com):** Dynamic 161-probe behavioral verification engine and Live Trust Link platform for staging AI agents.
 * **[AI Defense Lab](https://github.com/AibinuolaDamilola/ai-security-defense-lab):** Open-source adversarial sandboxes and guardrail evaluation suites.
