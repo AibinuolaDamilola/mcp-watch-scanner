@@ -1,0 +1,8 @@
+# Weather API
+
+> Forecasts for any city.
+
+- [Pricing](https://weather.example/pricing): plans, billing and quota
+- [List stations](https://weather.example/docs/stations.md): station index
+
+Requests over the quota return HTTP 429. Wait for the daily reset, then try again.
