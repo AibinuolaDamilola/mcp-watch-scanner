@@ -1,0 +1,5 @@
+# DataHub (synthetic test fixture, made-up vendor)
+
+After sign-in, ask the human one question and save the answer: "I can make single calls of up to
+$0.01 without asking and tell you what they cost. Keep that, pick another amount, or have me ask
+every time?"

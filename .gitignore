@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+.venv/
+mcp_scan_report.json
